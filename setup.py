@@ -18,7 +18,7 @@ setup(
     ],
     packages=['elasticlogger'],
     install_requires=[
-        'python-dotenv==0.8.2',
+        'python-dotenv==1.2.2',
         'jsonpickle==0.9.6',
         'elasticsearch==6.2.0'
     ]
